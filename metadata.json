@@ -1,0 +1,6 @@
+{
+  "name": "APPFORGE AI",
+  "description": "AI-powered Android app and website builder platform with live preview, source code editor, templates, and build management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
